@@ -42,6 +42,7 @@ What we build between client projects: DefeatScript, a language for writing Disc
 - <img src="https://raw.githubusercontent.com/bydefeat/DefeatMinecraft/main/.github/icon.svg" width="16" height="16" alt=""> **[DefeatMinecraft](https://github.com/bydefeat/DefeatMinecraft)** — Java and Bedrock server status, Query, player profiles and RCON.
 - <img src="https://raw.githubusercontent.com/bydefeat/DefeatLSP/main/.github/icon.svg" width="16" height="16" alt=""> **[DefeatLSP](https://github.com/bydefeat/DefeatLSP)** — VS Code extension: errors as you type, completion, hover and quick fixes.
 - <img src="https://raw.githubusercontent.com/bydefeat/DefeatMCP/main/.github/icon.svg" width="16" height="16" alt=""> **[DefeatMCP](https://github.com/bydefeat/DefeatMCP)** — MCP server so AI assistants can read the docs, and check and run DefeatScript.
+- <img src="https://raw.githubusercontent.com/bydefeat/DefeatStudio/main/.github/icon.svg" width="16" height="16" alt=""> **[DefeatStudio](https://github.com/bydefeat/DefeatStudio)** — A local web studio: design messages, wire flows with arrows and test them in a simulated Discord.
 
 ```sh
 npm i @bydefeat/defeatscript
