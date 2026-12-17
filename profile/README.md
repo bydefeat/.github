@@ -1,34 +1,54 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/bydefeat/.github/main/profile/logo.svg" alt="Defeat" width="96" height="85">
+  <img src="https://raw.githubusercontent.com/bydefeat/.github/main/profile/logo.svg" alt="DEFEAT" width="96" height="85">
 </p>
 
-<h1 align="center">Defeat</h1>
-
-<p align="center">
-  Open-source tools for building Discord bots with <code>$functions</code>.
-</p>
+<h1 align="center">DEFEAT</h1>
 
 <p align="center">
-  <a href="https://docs.defeat.vn">Documentation</a> ·
-  <a href="https://discord.defeat.vn">Discord</a> ·
-  <a href="https://defeat.vn">defeat.vn</a>
+  A software studio from Vietnam. We build software for clients, from idea to operation,<br>
+  and open-source our own tools when we have time to spare.
 </p>
+
+<p align="center">
+  <a href="https://defeat.vn">defeat.vn</a> ·
+  <a href="https://defeat.vn/services">Services</a> ·
+  <a href="https://defeat.vn/products">Products</a> ·
+  <a href="https://defeat.vn/contact">Contact</a> ·
+  <a href="https://docs.defeat.vn">Docs</a>
+</p>
+
+## What we do
+
+| Service | |
+| --- | --- |
+| [Custom software](https://defeat.vn/services/custom-software) | Systems built for your business: ERP, CRM, operations and integrations. |
+| [Websites and web apps](https://defeat.vn/services/web-development) | Corporate sites, e-commerce, portals and SEO-ready web apps. |
+| [Mobile apps](https://defeat.vn/services/mobile-apps) | Cross-platform iOS and Android apps, from MVP to scale, with store release support. |
+| [Dedicated team](https://defeat.vn/services/dedicated-team) | An engineering team that works inside your process. |
+| [Source code and solutions](https://defeat.vn/services/source-code-solutions) | Ready-made source code, deployed fast and customised to your brand. |
+| [Cloud, DevOps and maintenance](https://defeat.vn/services/cloud-devops) | Cloud infrastructure, CI/CD, monitoring and maintenance. |
+
+**How we work:** discovery and UX, UI design, development, then hosting with an SLA. Each step ends with a deliverable you review before we move on.
+
+Have a project? Write to [contact@defeat.vn](mailto:contact@defeat.vn) or use [defeat.vn/contact](https://defeat.vn/contact) for a free consultation and quote.
+
+## Open source
+
+What we build between client projects: DefeatScript, a language for writing Discord bots with `$functions`, and the packages around it.
 
 | | Project | What it does |
 | :-: | --- | --- |
-| <img src="https://raw.githubusercontent.com/bydefeat/DefeatScript/main/.github/icon.svg" width="40" height="40" alt=""> | [**DefeatScript**](https://github.com/bydefeat/DefeatScript) | The scripting language. Over 1100 functions and 86 events, checked when the bot starts, with its own gateway and REST client. |
+| <img src="https://raw.githubusercontent.com/bydefeat/DefeatScript/main/.github/icon.svg" width="40" height="40" alt=""> | [**DefeatScript**](https://github.com/bydefeat/DefeatScript) | The scripting language. Over 1100 functions, checked before the bot starts, with its own gateway and a sandbox mode. |
 | <img src="https://raw.githubusercontent.com/bydefeat/DefeatDB/main/.github/icon.svg" width="40" height="40" alt=""> | [**DefeatDB**](https://github.com/bydefeat/DefeatDB) | Variables, leaderboards and cooldowns on SQLite, PostgreSQL, MySQL, MariaDB, Turso, MongoDB, Redis or Deno KV. |
-| <img src="https://raw.githubusercontent.com/bydefeat/DefeatCanvas/main/.github/icon.svg" width="40" height="40" alt=""> | [**DefeatCanvas**](https://github.com/bydefeat/DefeatCanvas) | Rank, welcome and profile cards in one function, drawing, text layout and animated GIFs. |
-| <img src="https://raw.githubusercontent.com/bydefeat/DefeatMusic/main/.github/icon.svg" width="40" height="40" alt=""> | [**DefeatMusic**](https://github.com/bydefeat/DefeatMusic) | Lavalink v4 music: playback, queues, loop modes and filters, with no dependencies. |
+| <img src="https://raw.githubusercontent.com/bydefeat/DefeatCanvas/main/.github/icon.svg" width="40" height="40" alt=""> | [**DefeatCanvas**](https://github.com/bydefeat/DefeatCanvas) | Rank, welcome and profile cards, drawing, text layout and animated GIFs. |
+| <img src="https://raw.githubusercontent.com/bydefeat/DefeatMusic/main/.github/icon.svg" width="40" height="40" alt=""> | [**DefeatMusic**](https://github.com/bydefeat/DefeatMusic) | Lavalink v4 music: playback, queues, loop modes and filters. |
 | <img src="https://raw.githubusercontent.com/bydefeat/DefeatLinked/main/.github/icon.svg" width="40" height="40" alt=""> | [**DefeatLinked**](https://github.com/bydefeat/DefeatLinked) | Discord linked roles: the OAuth2 flow and role connection metadata. |
 | <img src="https://raw.githubusercontent.com/bydefeat/DefeatMinecraft/main/.github/icon.svg" width="40" height="40" alt=""> | [**DefeatMinecraft**](https://github.com/bydefeat/DefeatMinecraft) | Java and Bedrock server status, Query, player profiles and RCON. |
-| <img src="https://raw.githubusercontent.com/bydefeat/DefeatLSP/main/.github/icon.svg" width="40" height="40" alt=""> | [**DefeatLSP**](https://github.com/bydefeat/DefeatLSP) | Language server and VS Code extension: errors as you type, completion, hover and quick fixes. |
-| <img src="https://raw.githubusercontent.com/bydefeat/DefeatMCP/main/.github/icon.svg" width="40" height="40" alt=""> | [**DefeatMCP**](https://github.com/bydefeat/DefeatMCP) | MCP server so AI assistants can search functions, read the docs, and check and run DefeatScript. |
-
-## Quick start
+| <img src="https://raw.githubusercontent.com/bydefeat/DefeatLSP/main/.github/icon.svg" width="40" height="40" alt=""> | [**DefeatLSP**](https://github.com/bydefeat/DefeatLSP) | VS Code extension: errors as you type, completion, hover and quick fixes. |
+| <img src="https://raw.githubusercontent.com/bydefeat/DefeatMCP/main/.github/icon.svg" width="40" height="40" alt=""> | [**DefeatMCP**](https://github.com/bydefeat/DefeatMCP) | MCP server so AI assistants can read the docs, and check and run DefeatScript. |
 
 ```sh
-bun add @bydefeat/defeatscript
+npm i @bydefeat/defeatscript
 ```
 
 ```ts
@@ -43,5 +63,4 @@ const client = new DefeatClient({
 await client.login()
 ```
 
-Runs on Bun, Node 22.13+ and Deno 2. Everything here is licensed under LGPL-3.0.
-Packages are on npm under [`@bydefeat`](https://www.npmjs.com/org/bydefeat); the VS Code extension is on the [Marketplace](https://marketplace.visualstudio.com/items?itemName=bydefeat.defeatscript).
+Runs on Bun, Node 22.13+ and Deno 2. Docs at [docs.defeat.vn](https://docs.defeat.vn), packages on npm under [`@bydefeat`](https://www.npmjs.com/org/bydefeat), the editor extension on the [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=bydefeat.defeatscript). All LGPL-3.0. Questions and ideas are welcome on [Discord](https://discord.defeat.vn).
